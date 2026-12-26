@@ -1,6 +1,6 @@
 {
   "name": "masked-uuid",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Short, reversible URL slugs for UUIDs that keep the UUIDv7 creation time private",
   "keywords": [
     "base62",
